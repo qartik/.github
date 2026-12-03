@@ -52,20 +52,32 @@ Additionally, a set of examples using new capabilities shall be constructed and 
 
 ## Working Group & Getting Involved
 
-Chair: Proposed Kartik Singhal (Quantinuum)\
-Members: TBD
+Chair: Kartik Singhal (Quantinuum)
 
-If you would like to contribute to the workstream, please contact the chair.
+Members:
+
+- Leibniz Supercomputing Centre: Akshay Bhosale
+- Microsoft: Ian Davis, Stefan Wernli
+- Munich Quantum Software Company: Lukas Burgholzer, Daniel Haag
+- Munich Quantum Valley: Jorge Echavarria, Burak Mete
+- NVIDIA: Bettina Heim
+- Oak Ridge National Laboratory: Elaine Wong
+- Quantinuum: Alex Chernoguzov, Max Rüsch
+
+If you would like to contribute to the workstream, please contact
+[@qartik](https://github.com/qartik).
 
 ## Schedule
 
-Launch date: November 2, 2026\
+Launch date: December 3, 2026\
 Estimated end date: May 1, 2027\
-Meeting schedule and/or channel(s) of communication: TBD
+Meeting schedule and/or channel(s) of communication: every other Thursday,
+10–11 a.m. Central
 
 ## Status & Discussions
 
-The work and status is tracked in the form of a GitHub issue \<insert link\>.
+The work and status are tracked in
+[qir-spec issue #69](https://github.com/qir-alliance/qir-spec/issues/69).
 
 We encourage comments, inputs, and discussions on that issue.
 
