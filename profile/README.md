@@ -126,8 +126,9 @@ requirements for code repositories under the QIR Alliance are the following:
   of the broader org.
 - The project should be related in content to the goals and scope of the QIR
   Alliance as outlined above.
-- All code should be licensed under [MIT license](https://mit-license.org/), and
-  we highly recommend to ask new contributors to accept the CLA defined by the
+- All code should be licensed under the
+  [MIT license](https://opensource.org/license/mit), and we highly recommend to
+  ask new contributors to accept the CLA defined by the
   maintainers. Instructions for how to set up a basic bot that present the
   chosen CLA to new contributors and asks them to accept it can be found
   [here](https://github.com/qir-alliance/.github/blob/main/workflow-templates/utils/cla_bot_setup.md).
