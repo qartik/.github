@@ -67,7 +67,7 @@ specification that contains guidance for defining and documenting addition
 quantum instruction sets going forward.
 
 A template for a specification definition can be found
-[here](https://github.com/CommunitySpecification/1.0/blob/main/07-spec-template.md).
+[here](https://github.com/CommunitySpecification/Community_Specification/blob/V1.0/7._CS_Template.md).
 This may serve as inspiration but it is not required to follow the template
 precisely.
 
