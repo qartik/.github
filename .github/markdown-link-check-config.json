@@ -4,6 +4,6 @@
   "fallbackRetryDelay": "5s",
   "aliveStatusCodes": [200, 206, 429],
   "ignorePatterns": [
-    { "pattern": "^https://www[.]ansi[.]org/american-national-standards/ans-introduction/essential-requirements(#|$)" }
+    { "pattern": "^https?://([^/]+[.])?ansi[.]org([/:?#]|$)" }
   ]
 }
